@@ -1,5 +1,12 @@
 {
     "routes": [{
+            "src": "/dotfiles/install.sh",
+            "status": 302,
+            "headers": {
+                "Location": "https://raw.githubusercontent.com/jiwidi/dotfiles/master/install.sh"
+            }
+        },
+        {
             "handle": "filesystem"
         },
         {
