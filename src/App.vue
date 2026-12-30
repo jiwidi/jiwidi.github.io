@@ -33,11 +33,7 @@ import Navbar from './components/Navbar.vue';
 import LoadingBar from './components/LoadingBar.vue';
 import Terminal from './components/Terminal.vue';
 import { terminalState } from './lib/terminalMode.js';
-import { inject } from '@vercel/analytics';
-import { injectSpeedInsights } from '@vercel/speed-insights';
 import { startBackgroundPrefetch, prefetchAllSectionThumbs } from './lib/prefetch.js';
-inject();
-injectSpeedInsights();
 
 export default {
   name: 'App',
@@ -70,7 +66,6 @@ export default {
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { name: 'robots', content: 'index, follow' },
       { name: 'author', content: 'https://github.com/jiwidi' },
-      { rel: 'canonical', href: 'https://www.imjai.me/' },
     ],
   },
 };
