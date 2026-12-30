@@ -1,7 +1,11 @@
-# Vue 3 + Vite
+# jaimefh.com
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Run `npm ci`, then `npm run dev`. Use Node 22.20 or later.
+Run `npm test` and `npm run build` before a release.
 
-## Recommended IDE Setup
+GitHub Actions checks pull requests. After a merge to `master`, it copies the original photos to the private R2 bucket `jaimefh-originals`.
+It then deploys the `jaimefh` Worker and the static files. The gallery links to the original files on the same domain.
+The Worker serves only photos in the current manifest. The upload keeps older files in R2.
 
-- [VS Code](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
+The GitHub environment `cloudflare` permits deployments from `master` only. It holds the account ID and the credentials for this Worker and bucket.
+Cloudflare manages the custom domain and the www redirect. To repeat a deployment, run the Cloudflare workflow on `master`.

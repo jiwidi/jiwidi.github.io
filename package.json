@@ -10,8 +10,6 @@
         "preview": "vite preview"
     },
     "dependencies": {
-        "@vercel/analytics": "^1.1.3",
-        "@vercel/speed-insights": "^1.0.10",
         "animejs": "^4.5.0",
         "marked": "^12.0.0",
         "sharp": "^0.32.6",
@@ -24,6 +22,7 @@
     "devDependencies": {
         "@vitejs/plugin-vue": "^4.5.2",
         "sass": "^1.70.0",
-        "vite": "^5.0.8"
+        "vite": "^5.0.8",
+        "wrangler": "4.177.0"
     }
 }
